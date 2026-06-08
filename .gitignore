@@ -1,0 +1,18 @@
+# Generated artifacts
+models/
+reports/
+.ipynb_checkpoints/
+
+# Editor / agent state
+.cursor/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
